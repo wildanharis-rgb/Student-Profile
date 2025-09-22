@@ -1,0 +1,104 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Student Profile</title>
+  <!-- Font -->
+  <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@500;700&family=Open+Sans:wght@400;600&display=swap" rel="stylesheet">
+  <!-- CSS -->
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="container">
+
+    <!-- Card 1 -->
+    <div class="card" id="card1">
+      <h2>Student Profile</h2>
+      <div class="content">
+        <h2>Student Profile</h2>
+        <img src="foto tugas BWD.jpg" alt="Foto Mahasiswa" class="profile">
+        <p><strong>Nama:</strong> Wildan Syahari Abdul Haris</p>
+        <p><strong>NIM:</strong> 24110100042</p>
+        <p><strong>Tempat Kuliah:</strong> Universitas Cakrawala</p>
+        <p><strong>Hobi:</strong></p>
+        <ul>
+          <li>🎮 Main Game MLBB</li>
+          <li>🏸 Main Bulu Tangkis</li>
+          <li>🎨 Desain</li>
+        </ul>
+        <p><strong>Deskripsi:</strong> Saya adalah mahasiswa yang tertarik dengan bidang desain, khususnya pengembangan web, desain grafis, dan desain UI/UX modern.</p>
+      </div>
+    </div>
+
+    <!-- Card 2 -->
+    <div class="card" id="card2">
+      <h2>Let's Connect</h2>
+      <div class="content">
+        <h2>Let's Connect</h2>
+        <a href="https://www.instagram.com/willyx.8?igsh=ODVhZm5kbGllem0z" target="_blank" class="social-item">
+          <img src="https://cdn-icons-png.flaticon.com/512/1384/1384063.png" class="icon" alt="Instagram">
+          <div class="social-text">
+            <h3>Instagram</h3>
+            <p>@willyx.8</p>
+          </div>
+        </a>
+        <a href="https://www.tiktok.com/@wildan_083?_t=ZS-8zs1fpCUs09&_r=1" target="_blank" class="social-item">
+          <img src="https://cdn-icons-png.flaticon.com/512/3046/3046122.png" class="icon" alt="TikTok">
+          <div class="social-text">
+            <h3>TikTok</h3>
+            <p>@wildan_083</p>
+          </div>
+        </a>
+        <a href="https://www.linkedin.com/in/wildan-syahari-abdul-haris" target="_blank" class="social-item">
+          <img src="https://cdn-icons-png.flaticon.com/512/3536/3536505.png" class="icon" alt="LinkedIn">
+          <div class="social-text">
+            <h3>LinkedIn</h3>
+            <p>linkedin.com/in/wildan-syahari-abdul-haris</p>
+          </div>
+        </a>
+        <a href="https://mobbin.com/@Platypus_design" target="_blank" class="social-item">
+          <img src="https://mobbin.com/favicon.ico" class="icon" alt="Mobbin">
+          <div class="social-text">
+            <h3>Mobbin</h3>
+            <p>@Platypus_design</p>
+          </div>
+        </a>
+      </div>
+    </div>
+
+    <!-- Card 3 -->
+    <div class="card" id="card3">
+      <h2>Design Identity</h2>
+      <div class="content">
+        <h2>Platypus Design</h2>
+        <img src="Logo Platypus.jpg" alt="Logo Platypus" class="profile">
+        <p>
+          <strong>Platypus Design</strong> identitas saya sebagai UI/UX Designer yang saya gunakan
+          untuk menampilkan karya desain modern yang menekankan perpaduan antara estetika visual dan
+          fungsionalitas. Brand ini berfokus pada pemilihan warna yang selaras, tipografi yang menarik,
+          serta pengalaman pengguna yang sederhana namun intuitif. Melalui identitas ini, saya ingin
+          menunjukkan konsistensi gaya, perhatian pada detail, dan kemampuan menghadirkan desain yang
+          bukan hanya indah, tetapi juga bermanfaat bagi pengguna.
+        </p>
+      </div>
+    </div>
+
+  </div>
+
+  <!-- Script -->
+  <script>
+    const cards = document.querySelectorAll('.card');
+    cards.forEach(card => {
+      card.addEventListener('click', () => {
+        if (card.classList.contains('open')) {
+          card.classList.remove('open');
+        } else {
+          cards.forEach(c => c.classList.remove('open'));
+          card.classList.add('open');
+        }
+      });
+    });
+  </script>
+</body>
+</html>
